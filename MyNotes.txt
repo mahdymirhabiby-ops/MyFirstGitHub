@@ -7,6 +7,4 @@ Lesson 2: Creating a file
 Lesson 3: Editing a file
 
 GitHub helps me manage project versions.
-Lesson 4: Branch Management
 
-I am working on a separate branch.
