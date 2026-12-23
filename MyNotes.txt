@@ -1,0 +1,6 @@
+My First GitHub Project
+
+I am learning GitHub.
+
+Lesson 1: Creating a repository
+Lesson 2: Creating a file
