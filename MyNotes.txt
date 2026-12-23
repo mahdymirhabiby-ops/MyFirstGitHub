@@ -4,3 +4,6 @@ I am learning GitHub.
 
 Lesson 1: Creating a repository
 Lesson 2: Creating a file
+Lesson 3: Editing a file
+
+GitHub helps me manage project versions.
